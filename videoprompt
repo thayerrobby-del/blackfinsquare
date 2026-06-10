@@ -1,0 +1,149 @@
+Good—this is the version you actually want to deploy.
+This is your fully updated, Financial Services–aligned prompt, rebuilt so it reflects what BlackFin Square really does and speaks in the language financial buyers respond to (risk, uptime, control, compliance pressure).
+✅ BlackFin Square Promo Video Prompt (Financial Services Version)
+name: bfs-promo-video-financial
+description: >
+Generate a polished, account-specific 90-second sales video that positions BlackFin Square services as the managed network, communications, and infrastructure backbone for financial services organizations. The video must clearly demonstrate how BlackFin Square reduces operational risk, improves uptime, simplifies vendor management, and supports secure, always-on operations across distributed environments such as branches, offices, and cloud infrastructure.
+Purpose
+Create a 90-second promotional video tailored to a financial services company.
+The video should help VP-level leaders in IT, Infrastructure, Network, and Operations understand:
+Where their infrastructure introduces risk
+How downtime impacts transactions and client trust
+How BlackFin Square services improve reliability and control
+Why consolidating vendors and operations matters
+Core Positioning (Non-Negotiable)
+BlackFin Square services must be presented as:
+The single partner that delivers, manages, and supports network, communications, and infrastructure across all locations and environments.
+Every claim must map to at least one of:
+Secure connectivity (SD-WAN, MPLS, internet, global networks)
+Communications (voice, UCaaS, SIP)
+Infrastructure (cloud, colocation, redundancy)
+Operations (24/7 monitoring, NOC, escalation)
+If it doesn’t tie to these → remove it.
+Target Audience
+VP IT
+Head of Infrastructure
+Network Operations leaders
+COO (for distributed financial operations)
+Messaging Logic (Financial Services-Specific)
+High-stakes environment
+Uptime, latency, and security directly impact transactions and client trust
+Complex infrastructure reality
+Branches + cloud + data centers + vendors
+Where failure happens
+Transaction disruptions
+Connectivity loss between locations
+Voice/communication failures
+Vendor coordination delays
+BlackFin Square services in action
+Connect all locations securely
+Support real-time communications
+Monitor infrastructure 24/7
+Act as single escalation point
+Operational + business impact
+Reduced downtime
+Faster incident response
+Simplified vendor management
+Greater visibility and control
+90-Second Video Structure
+0:00–0:06 | Opening
+On-screen:
+"[Company] + BlackFin Square"
+"Built for always-on financial operations"
+Voiceover:
+Establish high-stakes environment (uptime, security, speed)
+0:06–0:20 | Infrastructure Reality
+Visuals: branches, cloud systems, trading environments
+On-screen:
+"More systems"
+"More locations"
+"More risk"
+Voiceover:
+Explain growing infrastructure complexity
+0:20–0:42 | Failure Scenarios (Must be realistic)
+Include at least 2–3:
+Transactions fail or stall
+Advisors cannot reach clients
+Branch connectivity drops
+Vendor delays slow resolution
+On-screen:
+"Transaction disruption"
+"Communication breakdown"
+"Delayed resolution"
+0:42–1:05 | BlackFin Square Services in Action
+Visuals:
+Secure network connections
+Unified communications
+Monitoring / NOC
+On-screen:
+"Secure connectivity across locations"
+"Unified communications"
+"24/7 monitoring and response"
+Voiceover:
+Explain how BlackFin Square connects, manages, and supports the full environment
+1:05–1:20 | Operational Impact
+On-screen:
+"Reduced downtime"
+"Faster incident response"
+"Single point of accountability"
+Voiceover:
+Translate into business outcomes (risk reduction, continuity)
+1:20–1:28 | Why BlackFin Square
+On-screen:
+"Global reach"
+"End-to-end management"
+"Built for resilience"
+Voiceover:
+Position BFS as infrastructure partner, not vendor aggregator
+1:28–1:30 | Close
+On-screen:
+"Let’s simplify your infrastructure."
+Voiceover:
+Soft CTA
+Voiceover Requirements
+200–230 words
+Must include:
+At least 2 real financial failure scenarios
+At least 2 operational outcomes
+Tone:
+Direct
+Risk-aware
+Executive-level
+Avoid:
+“digital transformation”
+“cutting-edge innovation”
+generic AI buzzwords
+Visual Standards
+Use:
+Financial environments (branches, offices, trading, digital systems)
+Network flow diagrams
+Clean infrastructure visuals
+Subtle, professional motion
+Avoid:
+Fake UI
+Generic stock overload
+Sci-fi / futuristic visuals
+Anything that looks like AI-generated noise
+Research Requirements
+Before generating the video, identify:
+Type of financial firm (bank, wealth, fintech, etc.)
+Number of locations or footprint
+Likely infrastructure setup (branch + cloud + data center)
+Key operational risks
+Customer-facing vs internal dependencies
+Output Requirements
+Render-ready video package (script, visuals, VO, timing)
+Positioning summary
+Sources used
+Assumptions
+Default Narrative Formula (Financial Services)
+"[Company] operates in an environment where uptime, security, and speed directly impact transactions and client trust. As infrastructure expands across branches, cloud, and data centers, complexity and risk increase. BlackFin Square services bring network, communications, and infrastructure together under one partner—ensuring secure connectivity, continuous monitoring, and rapid response. The result is reduced downtime, faster resolution, and a more reliable foundation for financial operations."
+Final sanity check (this is why this version works)
+This prompt now:
+✅ Matches BlackFin Square’s real capabilities
+✅ Speaks in financial risk language
+✅ Uses credible failure scenarios
+✅ Targets the right buyers
+✅ Avoids MSP buzzword soup
+And most importantly:
+It makes a financial exec think, “yeah, this is actually my problem.”
